@@ -1,6 +1,7 @@
 # MiCasa
 
 Version 1.0.0
+[![CI](https://github.com/mariusg0000/micasa/actions/workflows/ci.yml/badge.svg)](https://github.com/mariusg0000/micasa/actions/workflows/ci.yml)
 
 MiCasa is a private, self-hosted launch dashboard built with Next.js. Each signed-in user gets a separate, file-backed dashboard of sections and tiles linking to their own tools and sites.
 
