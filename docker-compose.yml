@@ -1,0 +1,18 @@
+services:
+  micasa:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: micasa
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      SESSION_SECRET: ${SESSION_SECRET:?SESSION_SECRET must be set}
+    volumes:
+      - micasa-data:/app/.micasa-data
+    restart: unless-stopped
+
+volumes:
+  micasa-data:

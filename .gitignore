@@ -1,0 +1,15 @@
+.next/
+node_modules/
+dist/
+coverage/
+.micasa-data/
+*.tsbuildinfo
+CLAUDE.md
+decisions/
+.env*
+!.env.example
+*.log
+.DS_Store
+.vscode/
+.idea/
+.turbo/
